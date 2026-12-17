@@ -2,7 +2,7 @@
 - 👀 I’m interested in C#, Unity3D, QML, Qt, and Python
 - 🌱 I’m currently learning QML & Python
 - 💞️ I’m looking to collaborate on anything I guess
-- 📫 How to reach me: adam@shernet.com or @AdamDavidSher on Twitter
+- 📫 How to reach me: adam@shernet.com
 
 <!---
 adamsher/adamsher is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
